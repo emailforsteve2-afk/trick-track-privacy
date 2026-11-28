@@ -1,6 +1,6 @@
 # Trick Track legal pages
 
-Public privacy policy and support pages for the Trick Track app (SealTeam Designs).
+Public privacy policy and support pages for the Trick Track app (SEAL Software Development LLC).
 
 After GitHub Pages is on:
 
